@@ -4,6 +4,8 @@ A Chrome and Edge extension (Manifest V3) with eleven QA checks you run on any w
 without pasting anything into the console. Each check draws its findings on the page and
 lists them in a panel you can copy into a bug report or test notes.
 
+![The extension menu next to a page where the Landmarks & headings check has outlined each region and listed the landmarks and headings in its panel](docs/screenshot.png)
+
 ## The checks
 
 | Check                    | What it looks at                                                                                         |
@@ -118,3 +120,11 @@ test/                  Playwright tests, one file per check
   License 2.0: `scripts/axe.min.js`; the build takes it from `node_modules`.
 - [Montserrat](https://github.com/JulietaUla/Montserrat) by The Montserrat Project Authors,
   under the SIL Open Font License 1.1: `fonts/Montserrat-VariableFont_wght.ttf`.
+
+## Context
+
+Personal project, November and December 2026.
+
+## Licence
+
+MIT. axe-core and Montserrat keep their own licences, listed above.
