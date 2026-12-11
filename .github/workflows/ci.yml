@@ -1,0 +1,31 @@
+# Runs Biome (lint + format check) and the page-check tests on every push to main and every
+# pull request, then builds the extension zip and keeps it as a workflow artifact.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx biome check .
+      - run: npx playwright install chromium --with-deps
+      - run: npm test
+      - run: npm run build:extension
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qa-page-checks-extension
+          path: dist/*.zip
+          retention-days: 30

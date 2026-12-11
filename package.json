@@ -1,0 +1,26 @@
+{
+  "name": "qa-page-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=4 \"test/*.test.mjs\"",
+    "coverage": "rm -rf coverage && COVERAGE=1 node --test --test-concurrency=4 \"test/*.test.mjs\" && node tools/coverage-report.mjs",
+    "build:extension": "node tools/build-extension.mjs",
+    "release:patch": "node tools/bump-version.mjs patch",
+    "release:minor": "node tools/bump-version.mjs minor",
+    "release:major": "node tools/bump-version.mjs major",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "acorn": "^8.14.0",
+    "acorn-walk": "^8.3.4",
+    "axe-core": "4.10.3",
+    "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

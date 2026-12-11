@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "QA Page Checks",
+  "version": "1.1.2",
+  "description": "Eleven QA checks: language, links, copy, accessibility, focus order, landmarks, screen reader, zoom, SEO, performance, contrast.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "QA Page Checks",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

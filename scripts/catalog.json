@@ -1,0 +1,79 @@
+[
+  {
+    "file": "language.js",
+    "title": "Language",
+    "desc": "Spelling, grammar, terms and style (EN/DE), optional LanguageTool grammar.",
+    "group": "testing",
+    "icon": "lang"
+  },
+  {
+    "file": "links.js",
+    "title": "Link analysis",
+    "desc": "Broken links, missing sections, redirects, other-language pages, vague text.",
+    "group": "testing",
+    "icon": "link"
+  },
+  {
+    "file": "copy.js",
+    "title": "Product copy",
+    "desc": "In-product strings vs common UX writing guidelines.",
+    "group": "testing",
+    "icon": "copy"
+  },
+  {
+    "file": "accessibility.js",
+    "title": "Accessibility",
+    "desc": "WCAG 2.2 AA: automatic findings + a guided human checklist.",
+    "group": "feature",
+    "icon": "a11y"
+  },
+  {
+    "file": "taborder.js",
+    "title": "Focus order",
+    "desc": "Walk the page with Tab; keyboard order drawn on the page, traps flagged.",
+    "group": "inspect",
+    "icon": "focus"
+  },
+  {
+    "file": "landmarks.js",
+    "title": "Landmarks & headings",
+    "desc": "Page regions and heading outline a screen reader uses.",
+    "group": "inspect",
+    "icon": "landmark"
+  },
+  {
+    "file": "screenreader.js",
+    "title": "Screen reader",
+    "desc": "What a screen reader would announce for any element.",
+    "group": "inspect",
+    "icon": "speak"
+  },
+  {
+    "file": "zoom.js",
+    "title": "Zoom, text & spacing",
+    "desc": "Zoom, larger text and text spacing; what overflows or clips.",
+    "group": "inspect",
+    "icon": "zoom"
+  },
+  {
+    "file": "seo.js",
+    "title": "SEO & metadata",
+    "desc": "Title, description, canonical, Open Graph, Twitter cards, headings and alt, from the page.",
+    "group": "testing",
+    "icon": "seo"
+  },
+  {
+    "file": "performance.js",
+    "title": "Performance",
+    "desc": "Load timings, Core Web Vitals and the heaviest resources, from the browser.",
+    "group": "testing",
+    "icon": "perf"
+  },
+  {
+    "file": "colorblind.js",
+    "title": "Colour & contrast",
+    "desc": "See the page as each colour blindness sees it; check text contrast (WCAG 2.2 and APCA).",
+    "group": "inspect",
+    "icon": "contrast"
+  }
+]
